@@ -63,7 +63,7 @@ Invalid input returns 400 and a duplicate save returns 409. Check the outside da
 
 Run `npm test` from the project folder. The tests in tests/server.test.js and tests/database.test.js use sample responses so they can run without a Supabase account.
 
-To check the site yourself, search for Berlin from Home. Try Remote only, then Reset. Go to the next page and back. Search for a made-up word to check the empty results. Pick a city and make sure changing the city clears the old pin. Save a job, refresh the page and check that it appears once. Repeat this on the browsers listed above.
+To check the site yourself, search for Berlin from Home, then try Remote only, then Reset. Go to the next page and back. Search for a made-up or chosen word to check the empty results. Pick a city and make sure changing the city clears the old pin. Save a job, then refresh the page and check if it appears. Repeat this on the different browsers listed above.
 
 ## Connecting Supabase and running on a server
 

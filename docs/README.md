@@ -2,21 +2,21 @@
 
 [Open CareerMap](https://inst-377-final-project-azure.vercel.app)
 
-I made CareerMap for INST377 because I wanted to see where companies were hiring without having to look up each city separately. I started with jobs in Europe to see how easy it would be to search outside the US. The jobs come from Arbeitnow, so a lot of the listings are in Germany.
+I made Career Map for this project because I knew it would be nice to see where companies were hiring just by looking without having to look up each company or role separately with the filters. I chose to start with jobs in Europe to see how easy it would be to search for jobs outside of the US. The jobs come from Arbeitnow (a german based API), so a lot of the listings are in Germany.
 
 ## How to use it
 
-- **Home** lets you search by job title, company or city. You can also leave the search blank to see all the jobs that loaded.
-- **Hiring Map** shows five jobs at a time. Previous and Next go through those jobs. Load more jobs gets another group from Arbeitnow.
+- **Home** You can search by job title, company or city. You can also leave the search blank to see all the jobs that loaded.
+- **Hiring Map** shows five jobs at a time per page, with Previous and Next buttons to go through those jobs. Load more jobs gets more job titles from Arbeitnow.
 - **About** explains where the listings come from, what the chart counts and who can see saved jobs.
 
-For example, try searching for developer. The chart shows the top three cities across the results. Click **Map this city**, check the city and country, then click **Find city** and pick a match. The pin shows the general area. Check the original posting for the office address.
+For example, try searching for "developer". The chart shows the top three cities across the results. Click **Map this city**, look at the city and country, then click **Find city** and choose an option. The pin shows the general location. You can check the original posting for the office address.
 
-You can open **Details** and save a job to come back to later. Everyone using the same server can see that list.
+You can open **Details** and even save a job to come back later. Everyone that uses the same server will see that list of saved jobs.
 
 ## Browsers
 
-I designed the site for Chrome, Edge, Firefox and Safari on desktop, Safari on iOS and Chrome on Android. The map and chart stack on smaller screens. You need an internet connection to load the jobs and map.
+I designed this site for Chrome, Edge, Firefox and Safari on desktop mainly, and also Safari on iOS and Chrome on Android. The map and chart stack on smaller screens. You need an internet connection to load the jobs and map.
 
 [Go to the Developer Manual](#developer-manual)
 
@@ -75,6 +75,6 @@ To check the site yourself, search for Berlin from Home. Try Remote only, then R
 
 ## Known issues and next steps
 
-- The chart only counts jobs that have loaded. It skips missing locations and common remote-only labels. A region or a listing with multiple cities can still get counted as one city. You can edit the city and country before looking it up.
-- The feed can change and saved links can expire. Check the original listing before applying.
-- The live site runs on Vercel and uses Supabase. Everyone sees the same saved jobs. I still want to finish testing across browsers, add a way to remove jobs and give each person their own list.
+- The chart on the Hiring Map page only counts jobs that have loaded. Any region or a job post that has multiple cities will get counted as one city. You can edit the city and country before looking it up.
+- The feeds change and saved links can expire. Please check the original listing before applying.
+- The live site uses Vercel and Supabase. Everyone sees the same saved jobs on the live site. I still want to add a way to remove jobs and give each person their own list.

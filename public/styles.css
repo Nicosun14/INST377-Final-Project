@@ -1,0 +1,386 @@
+/* Shared page styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: whitesmoke;
+    color: black;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+header,
+main,
+footer {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+header {
+    background: white;
+    border-bottom: 1px solid gainsboro;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.brand {
+    color: royalblue;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: darkslategray;
+    text-decoration: none;
+    padding-bottom: 3px;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    border-bottom: 2px solid royalblue;
+    color: mediumblue;
+    font-weight: bold;
+}
+
+a {
+    color: mediumblue;
+}
+
+h1 {
+    font-size: 28px;
+}
+
+h2 {
+    font-size: 21px;
+    margin-top: 28px;
+}
+
+h3 {
+    font-size: 18px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+button,
+.button {
+    display: inline-block;
+    padding: 8px 12px;
+    border: 1px solid gray;
+    border-radius: 6px;
+    background: royalblue;
+    border-color: royalblue;
+    color: white;
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button:hover,
+.button:hover {
+    background: midnightblue;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: default;
+}
+
+input,
+select {
+    width: 100%;
+    min-width: 0;
+    padding: 8px;
+    border: 1px solid gray;
+    background: white;
+    color: black;
+    font: inherit;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+:focus-visible {
+    outline: 3px solid navy;
+    outline-offset: 2px;
+}
+
+/* Search and location forms */
+.filters,
+.city-form {
+    display: flex;
+    align-items: end;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.filters {
+    padding: 16px;
+    border: 1px solid gainsboro;
+    background: white;
+}
+
+.filters > div,
+.city-form > div {
+    flex: 1;
+    min-width: 150px;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    min-height: 40px;
+    gap: 8px;
+}
+
+.checkbox input {
+    width: auto;
+}
+
+.small {
+    font-size: 14px;
+    color: dimgray;
+}
+
+/* Map and chart */
+.map-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    gap: 24px;
+}
+
+.map-layout > section {
+    min-width: 0;
+    align-self: start;
+    padding: 16px;
+    background: white;
+    border: 1px solid gainsboro;
+}
+
+.location-options {
+    margin-bottom: 12px;
+}
+
+#map {
+    height: 350px;
+    border: 1px solid darkgray;
+    background: whitesmoke;
+    z-index: 0;
+}
+
+.chart-wrap {
+    height: 180px;
+}
+
+/* Job results use a plain list */
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 24px 0 12px;
+}
+
+.section-heading h2 {
+    margin: 0;
+}
+
+.job-card {
+    padding: 16px;
+    background: white;
+    border-bottom: 1px solid silver;
+    overflow-wrap: anywhere;
+}
+
+.job-card h3,
+.job-card p {
+    margin: 5px 0;
+}
+
+.eyebrow {
+    font-weight: bold;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.saved-section {
+    margin-top: 30px;
+    padding: 16px;
+    background: aliceblue;
+    border-top: 2px solid steelblue;
+}
+
+/* Job details popup */
+dialog {
+    width: min(700px, 92vw);
+    max-height: 85vh;
+    padding: 24px;
+    border: 1px solid gray;
+    color: black;
+}
+
+dialog::backdrop {
+    background: black;
+    opacity: 0.53;
+}
+
+.close-button {
+    float: right;
+    margin: 0 0 10px 16px;
+}
+
+#detail-description {
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+footer {
+    margin-top: 30px;
+    border-top: 1px solid darkgray;
+    font-size: 14px;
+}
+
+.skip {
+    position: absolute;
+    top: -100px;
+}
+
+.skip:focus {
+    top: 0;
+    padding: 10px;
+    background: white;
+    z-index: 9999;
+}
+
+@media (max-width: 750px) {
+    .map-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .filters > div {
+        flex-basis: 100%;
+    }
+
+    header,
+    main,
+    footer {
+        padding: 16px;
+    }
+}
+
+.secondary {
+    background: white;
+    color: mediumblue;
+    border-color: steelblue;
+}
+
+.secondary:hover,
+.job-card:hover {
+    background: aliceblue;
+}
+
+.panel h2,
+.saved-section .section-heading {
+    margin-top: 0;
+}
+
+.job-card h3 {
+    color: midnightblue;
+}
+
+.remote-label {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 2px 7px;
+    background: aliceblue;
+    color: midnightblue;
+    border: 1px solid lightsteelblue;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.shortcuts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+#results-heading,
+#saved-jobs-heading {
+    scroll-margin-top: 16px;
+}
+
+[hidden] {
+    display: none;
+}
+
+.info-page {
+    max-width: 820px;
+}
+
+.info-page h2 {
+    color: midnightblue;
+}
+
+.info-note {
+    background: aliceblue;
+    border-left: 4px solid steelblue;
+    padding: 12px 16px;
+}
+
+/* Bootstrap Icons follow the button text color. */
+.search-jobs::before,
+.map-city::before,
+#save-job::before,
+#detail-link::before,
+.job-card a[target="_blank"]::before {
+    content: "";
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    vertical-align: -0.15em;
+    margin-right: 6px;
+    background-color: currentColor;
+    -webkit-mask: var(--icon) center / contain no-repeat;
+    mask: var(--icon) center / contain no-repeat;
+}
+
+.search-jobs {
+    --icon: url("icons/search.svg");
+}
+
+.map-city {
+    --icon: url("icons/geo-alt.svg");
+}
+
+#save-job {
+    --icon: url("icons/bookmark.svg");
+}
+
+#detail-link,
+.job-card a[target="_blank"] {
+    --icon: url("icons/box-arrow-up-right.svg");
+}

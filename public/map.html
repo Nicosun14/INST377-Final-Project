@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Hiring Map | CareerMap</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+        <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" defer></script>
+        <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js" defer></script>
+        <script src="map.js" defer></script>
+    </head>
+    <body>
+        <a class="skip" href="#main">Skip to content</a>
+        <header>
+            <a class="brand" href="index.html">CareerMap</a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="map.html" aria-current="page">Hiring Map</a>
+            </nav>
+        </header>
+        <main id="main">
+            <section class="page-heading compact">
+                <h1>Hiring Map</h1>
+            </section>
+            <form id="filters" class="filters">
+                <div>
+                    <label for="search">Title, company, or city</label>
+                    <input id="search" type="search" placeholder="Try developer or Berlin">
+                </div>
+                <label class="checkbox">
+                    <input id="remote" type="checkbox">
+                    Remote only
+                </label>
+                <button class="search-jobs" type="submit">Search jobs</button>
+                <button type="button" class="secondary" id="reset">Reset</button>
+            </form>
+            <p id="job-status" role="status">Loading jobs…</p>
+            <p class="shortcuts">
+                <a href="#results-heading">View job openings</a>
+                <a href="#saved-jobs-heading">View saved jobs</a>
+            </p>
+            <div class="map-layout">
+                <section class="panel map-panel">
+                    <div class="panel-heading"><h2>Explore a city</h2></div>
+                    <form id="city-form" class="city-form">
+                        <div>
+                            <label for="city">City</label>
+                            <input id="city" value="Berlin" required maxlength="100">
+                        </div>
+                        <div>
+                            <label for="country">Country</label>
+                            <select id="country">
+                                <option value="DE">Germany</option>
+                                <option value="GB">United Kingdom</option>
+                                <option value="FR">France</option>
+                                <option value="NL">Netherlands</option>
+                                <option value="AT">Austria</option>
+                                <option value="CH">Switzerland</option>
+                                <option value="ES">Spain</option>
+                                <option value="IT">Italy</option>
+                                <option value="US">United States</option>
+                                <option value="CA">Canada</option>
+                            </select>
+                        </div>
+                        <button>Find city</button>
+                    </form>
+                    <p id="map-status" role="status"></p>
+                    <div id="location-options" class="location-options"></div>
+                    <div id="map" aria-label="Interactive city map"></div>
+                </section>
+                <section class="panel">
+                    <h2>Jobs by city</h2>
+                    <p class="small">Top three cities in your search results.</p>
+                    <div class="chart-wrap">
+                        <canvas id="city-chart" role="img" aria-label="Job counts by city"></canvas>
+                    </div>
+                    <ul id="chart-summary" class="small"></ul>
+                </section>
+            </div>
+            <div class="section-heading">
+                <h2 id="results-heading">Job openings</h2>
+                <button id="load-more" class="secondary" type="button">Load more jobs</button>
+            </div>
+            <div id="jobs" class="jobs"></div>
+            <div id="results-pagination" class="actions" hidden>
+                <button id="previous-jobs" type="button" disabled>Previous</button>
+                <span id="results-page" role="status"></span>
+                <button id="next-jobs" type="button">Next</button>
+            </div>
+            <section class="saved-section">
+                <div class="section-heading">
+                    <h2 id="saved-jobs-heading">Saved jobs</h2>
+                    <button id="refresh-saved" class="secondary">Refresh saved jobs</button>
+                </div>
+                <p id="storage-note" class="small"></p>
+                <p id="saved-status" role="status"></p>
+                <div id="saved-jobs" class="jobs"></div>
+            </section>
+            <dialog id="details">
+                <button id="close-details" class="secondary close-button">Close</button>
+                <h2 id="detail-title"></h2>
+                <p id="detail-company"></p>
+                <p id="detail-location"></p>
+                <p id="detail-type" class="small"></p>
+                <div id="detail-description"></div>
+                <div class="actions">
+                    <a id="detail-link" class="button" target="_blank" rel="noopener noreferrer">
+                        Open original posting
+                    </a>
+                    <button id="save-job" class="secondary">Save job</button>
+                </div>
+                <p id="save-status" role="status"></p>
+            </dialog>
+        </main>
+        <footer>
+            <p>CareerMap · INST377</p>
+            <p>
+                Job data from
+                <a href="https://www.arbeitnow.com">Arbeitnow</a>. City data from
+                <a href="https://open-meteo.com">Open-Meteo</a>
+                and
+                <a href="https://www.geonames.org">GeoNames</a>.
+            </p>
+        </footer>
+    </body>
+</html>

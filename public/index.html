@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Home | CareerMap</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <a class="skip" href="#main">Skip to content</a>
+        <header>
+            <a class="brand" href="index.html">CareerMap</a>
+            <nav aria-label="Main navigation">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="about.html">About</a>
+                <a href="map.html">Hiring Map</a>
+            </nav>
+        </header>
+        <main id="main" class="info-page">
+            <h1>CareerMap Job Search</h1>
+            <p>Find openings across Europe, check where a job is located, and save listings to revisit later.</p>
+
+            <form class="filters" action="map.html" method="get">
+                <div>
+                    <label for="home-search">Job title, company, or city</label>
+                    <input id="home-search" type="search" name="search" placeholder="Try developer or Berlin">
+                </div>
+                <button class="search-jobs" type="submit">Search jobs</button>
+            </form>
+            <p><a href="map.html">Browse all jobs on the Hiring Map</a></p>
+
+            <h2>What to try first</h2>
+            <ol>
+                <li>Search for a role like <strong>developer</strong> to see which cities have openings.</li>
+                <li>Choose <strong>Map this city</strong>, check the country, then select <strong>Find city</strong>.</li>
+                <li>Open <strong>Details</strong> to read the posting or save it for later.</li>
+            </ol>
+            <p class="info-note">Looking for work from home? Select <strong>Remote only</strong> on the Hiring Map
+                and run your search again. Check the posting for any location requirements.</p>
+            <p><a href="about.html">Where do the listings come from?</a></p>
+        </main>
+        <footer>
+            <p>CareerMap - INST377</p>
+            <p>
+                Job data:
+                <a href="https://www.arbeitnow.com">Arbeitnow</a>. City data:
+                <a href="https://open-meteo.com">Open-Meteo</a>
+                and
+                <a href="https://www.geonames.org">GeoNames</a>.
+            </p>
+        </footer>
+    </body>
+</html>

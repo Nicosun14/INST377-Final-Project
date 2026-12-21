@@ -1,0 +1,10 @@
+{
+  "name": "careermap",
+  "version": "1.0.0",
+  "private": true,
+  "description": "INST377 job search and hiring map project",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js", "test": "node --test" },
+  "engines": { "node": ">=22" },
+  "dependencies": { "dotenv": "16.6.1", "express": "5.1.0" }
+}

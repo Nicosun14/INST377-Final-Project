@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>About | CareerMap</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <a class="skip" href="#main">Skip to content</a>
+        <header>
+            <a class="brand" href="index.html">CareerMap</a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html" aria-current="page">About</a>
+                <a href="map.html">Hiring Map</a>
+            </nav>
+        </header>
+        <main id="main" class="info-page">
+            <h1>About CareerMap</h1>
+            <p>I built CareerMap for INST377 to make it easier to compare job locations.
+                If you’re open to moving, you can start with a job title and see which cities come up.</p>
+
+            <h2>Why Europe?</h2>
+            <p>I wanted to see if looking for jobs in another country could be as straightforward as
+                searching in the US. I chose Arbeitnow because it lists jobs across Europe, especially in Germany.</p>
+
+            <h2>Reading the Hiring Map</h2>
+            <p><strong>Jobs by city</strong> shows the three most common cities in your results. Jobs without a city are skipped.
+                The chart uses every page of results.</p>
+            <p class="info-note">For example, Berlin can have 12 matches even when you only see five jobs on the page. Choose <strong>Load more jobs</strong> to expand the search.</p>
+            <p><strong>Explore a city</strong> uses Open-Meteo to find the city you select.
+                The pin shows its approximate center. Check the original posting for the office address.</p>
+
+            <h2>Who can see saved jobs?</h2>
+            <p>Everyone using this version of CareerMap shares one saved list.
+                Open the original posting to check whether the employer is still accepting applications.</p>
+            <p><a class="button" href="map.html">Open Hiring Map</a></p>
+        </main>
+        <footer>
+            <p>CareerMap - INST377</p>
+            <p>
+                Job data:
+                <a href="https://www.arbeitnow.com">Arbeitnow</a>. City data:
+                <a href="https://open-meteo.com">Open-Meteo</a>
+                and
+                <a href="https://www.geonames.org">GeoNames</a>.
+            </p>
+        </footer>
+    </body>
+</html>

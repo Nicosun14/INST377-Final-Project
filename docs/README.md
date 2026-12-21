@@ -1,5 +1,7 @@
 # CareerMap
 
+[Open CareerMap](https://inst-377-final-project-azure.vercel.app)
+
 I made CareerMap for INST377 because I wanted to see where companies were hiring without having to look up each city separately. I started with jobs in Europe to see how easy it would be to search outside the US. The jobs come from Arbeitnow, so a lot of the listings are in Germany.
 
 ## How to use it
@@ -69,10 +71,10 @@ To check the site yourself, search for Berlin from Home. Try Remote only, then R
 2. Copy .env.example to .env in the project folder. Set STORAGE_MODE to supabase and fill in SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY. Keep the key on the server and leave .env out of Git.
 3. Restart with `npm start`. Save a job and check the row in Supabase. Reload the page to make sure the server reads it back. The old local list stays on your computer.
 4. For Vercel, import the GitHub repository and use the folder containing package.json as the project root. Add the same three settings to Vercel. Production requires Supabase. The Express app is exported from server.js.
-5. Deploy and test all three pages, including saving and reloading a job. Add the live site link here once it works.
+5. Deploy and test all three pages, including saving and reloading a job.
 
 ## Known issues and next steps
 
 - The chart only counts jobs that have loaded. It skips missing locations and common remote-only labels. A region or a listing with multiple cities can still get counted as one city. You can edit the city and country before looking it up.
 - The feed can change and saved links can expire. Check the original listing before applying.
-- This version runs locally. The next steps are to verify Supabase, deploy to Vercel and finish browser testing. After that I would add a way to remove saved jobs and give each person their own list.
+- The live site runs on Vercel and uses Supabase. Everyone sees the same saved jobs. I still want to finish testing across browsers, add a way to remove jobs and give each person their own list.

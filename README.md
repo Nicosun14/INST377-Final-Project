@@ -1,5 +1,7 @@
 # CareerMap
 
+[Open CareerMap](https://inst-377-final-project-azure.vercel.app)
+
 I made CareerMap for INST377 to search for jobs and see where companies are hiring across Europe. You can compare cities on the Hiring Map and save jobs to look at later.
 
 The site targets Chrome, Edge, Firefox and Safari on desktop, Safari on iOS and Chrome on Android.
